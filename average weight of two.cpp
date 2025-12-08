@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+    int avg, w1, w2;
+    int w3;
+    scanf("%d %d %d", &avg, &w1, &w2);
+    w3 = (avg * 3) - (w1+w2);
+    printf("%d", w3);
+    return 0;
+}
